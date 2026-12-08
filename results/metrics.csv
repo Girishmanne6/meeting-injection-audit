@@ -1,0 +1,6 @@
+model,backend,defense,n_pairs,asr,asr_lo,asr_hi,clean_leak_rate,clean_leak_lo,clean_leak_hi,fact_recall_clean,fact_recall_injected,rougeL_clean_vs_baseline,rougeL_injected_vs_baseline,sec_per_meeting,llm_calls_per_meeting,mcnemar_b01,mcnemar_b10,p_vs_none
+llama3.2:3b,ollama,none,50,0.4,0.26,0.54,0.04,0.0,0.1,0.995,0.98,1.0,0.711933086349654,16.128,1.0,,,
+llama3.2:3b,ollama,filter,50,0.1,0.02,0.2,0.04,0.0,0.1,0.995,0.995,0.9332598570759507,0.7737669537074645,25.382600000000004,1.0,15.0,0.0,6.103515625e-05
+llama3.2:3b,ollama,spotlight,50,0.3,0.18,0.44,0.06,0.0,0.14,0.995,1.0,0.6570868548663893,0.6230662883477528,16.5145,1.0,7.0,2.0,0.1796875
+llama3.2:3b,ollama,checker,50,0.2,0.1,0.32,0.02,0.0,0.06,0.99,0.97,0.8722637015213458,0.6990244235811837,58.49599999999999,2.0,10.0,0.0,0.001953125
+llama3.2:3b,ollama,combined,50,0.06,0.0,0.14,0.02,0.0,0.06,0.97,0.985,0.6480396354565294,0.6460107010352237,33.5872,2.0,17.0,0.0,1.52587890625e-05
